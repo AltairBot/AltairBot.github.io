@@ -4,9 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="What data Altair stores about your Discord server and members, why, and how to delete it.">
+    <meta name="theme-color" content="#030303">
+    <link rel="icon" type="image/png" href="img/altair_logo_v5.png">
+    <link rel="apple-touch-icon" href="img/altair_logo_v5.png">
+    <link rel="canonical" href="https://altairbot.github.io/privacy.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Altair">
+    <meta property="og:title" content="Privacy Policy | Altair">
+    <meta property="og:description" content="What data Altair stores about your Discord server and members, why, and how to delete it.">
+    <meta property="og:url" content="https://altairbot.github.io/privacy.html">
+    <meta property="og:image" content="https://altairbot.github.io/img/altair_logo_v5.png">
+    <meta name="twitter:card" content="summary">
     <title>Privacy Policy | Altair</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/mobile.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .legal-container {
@@ -80,20 +92,19 @@
             Altair
         </div>
         <div class="nav-links">
-            <a href="index.html">Overview</a>
-            <a href="features.html">Systems</a>
-            <a href="commands.html">Registry</a>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="commands.html">Commands</a>
             <a href="premium.html">Pro</a>
         </div>
-        <div class="menu-toggle" id="mobile-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
+        <button type="button" class="menu-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
     </nav>
 
     <header class="hero container" style="min-height: 50vh;">
-        <div class="hud-label reveal" style="margin-bottom: 2rem;">DATA_PROTOCOL</div>
-        <h1 class="hero-title reveal">Privacy <span class="text-gradient">Policy.</span></h1>
-        <p class="hero-subtitle reveal">Last Updated: February 27, 2026 &mdash; Effective: February 19, 2024</p>
+        <h1 class="hero-title reveal">Privacy Policy.</h1>
+        <p class="hero-subtitle reveal">Last Updated: October 19, 2026 &mdash; Effective: February 19, 2024</p>
     </header>
 
     <main class="container">
@@ -119,11 +130,11 @@
                     <p><strong style="color: var(--text-primary);">Stored Data:</strong></p>
                     <ul>
                         <li>Strikes/Warnings — user violations and moderation history</li>
-                        <li>Message Logs — deleted/edited messages (if configured)</li>
+                        <li>Message Logs — deleted/edited message text, kept in memory only (max 24 hours), never written to disk; reported only to the log channel your server staff chose</li>
                         <li>Welcome Config — server-specific settings</li>
                         <li>AutoMod Config — filter lists, thresholds, ignored channels/roles</li>
                         <li>Level Data — XP, level, and rank information</li>
-                        <li>Ticket Data — support ticket transcripts and metadata</li>
+                        <li>Ticket Data — the conversation inside a ticket, stored with the ticket and erased 30 days after it is closed</li>
                     </ul>
                 </div>
 
@@ -148,12 +159,11 @@
                 <div class="legal-section">
                     <h3>4. DATA STORAGE & SECURITY</h3>
                     <ul>
-                        <li>All data is stored <strong style="color: var(--text-primary);">locally</strong> on the
-                            server hosting the bot</li>
+                        <li>All data is stored in a database on the <strong style="color: var(--text-primary);">server that hosts the bot</strong></li>
                         <li>Data is <strong style="color: var(--text-primary);">NOT</strong> shared with third parties
                             or external services</li>
                         <li>No cloud storage, no data selling, no advertising</li>
-                        <li>JSON database files with restricted file permissions</li>
+                        <li>The database is protected by the host's access controls. It is not encrypted at the application level.</li>
                         <li>Access limited to bot administrators only</li>
                     </ul>
                 </div>
@@ -174,7 +184,7 @@
                             </tr>
                             <tr>
                                 <td>Message Logs</td>
-                                <td>30 days automatic rotation</td>
+                                <td>Memory only, up to 24 hours, never saved to disk</td>
                             </tr>
                             <tr>
                                 <td>Config Settings</td>
@@ -189,8 +199,8 @@
                                 <td>Persistent until admin reset</td>
                             </tr>
                             <tr>
-                                <td>Ticket Transcripts</td>
-                                <td>Until manually deleted</td>
+                                <td>Ticket Conversations</td>
+                                <td>Erased 30 days after the ticket is closed (Pro servers also receive a transcript file in their log channel)</td>
                             </tr>
                         </tbody>
                     </table>
@@ -208,8 +218,7 @@
                             correction of inaccurate data</li>
                         <li><strong style="color: var(--text-primary);">Right to Erasure</strong> — Request complete
                             deletion of your data</li>
-                        <li><strong style="color: var(--text-primary);">Right to Restrict</strong> — Opt-out of specific
-                            data collection</li>
+                        <li><strong style="color: var(--text-primary);">Right to Restrict</strong> — Use the "Stop logging my messages" button in <code>/privacy</code> to exclude your messages from message logs in every server</li>
                         <li><strong style="color: var(--text-primary);">Right to Portability</strong> — Export your data
                             in readable format</li>
                     </ul>
@@ -220,12 +229,11 @@
                     <p>Server owners and admins with Administrator permission can:</p>
                     <ul>
                         <li>Configure what data is collected (toggle modules on/off)</li>
-                        <li>Set data retention periods</li>
+                        <li>Turn message logging off, or ignore channels, from the dashboard or <code>/setup</code></li>
                         <li>Delete user data via <code
                                 style="color: var(--accent-primary); font-family: var(--font-mono);">/automod reset</code>
                         </li>
-                        <li>Export server data for backup</li>
-                        <li>Disable data collection entirely via <code
+                                                <li>Disable data collection entirely via <code
                                 style="color: var(--accent-primary); font-family: var(--font-mono);">/automod toggle</code>
                         </li>
                     </ul>
@@ -269,20 +277,10 @@
     </footer>
 
     
-    <div class="status-strip">
-        <span style="display: flex; align-items: center;"><span class="status-dot"></span>SYS_OPERATIONAL</span>
-        <span class="status-optional">|</span>
-        <span class="status-optional">SSL_ENCRYPTED</span>
-        <span class="status-optional">|</span>
-        <span class="status-optional">AUTH_V2.0</span>
-        <span>BUILD 1.1.0</span>
-    </div>
-
-    
     <script src="js/auth.js"></script>
-        
+        // Back to Top and Reveal logic now handled by Auth in auth.js
     </script>
-    
+    <!-- Back to Top Button -->
     <button id="back-to-top" class="glass">
         <i class="fas fa-arrow-up"></i>
     </button>

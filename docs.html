@@ -4,9 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How to set up and use Altair on your Discord server, module by module.">
+    <meta name="theme-color" content="#030303">
+    <link rel="icon" type="image/png" href="img/altair_logo_v5.png">
+    <link rel="apple-touch-icon" href="img/altair_logo_v5.png">
+    <link rel="canonical" href="https://altairbot.github.io/docs.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Altair">
+    <meta property="og:title" content="Documentation | Altair">
+    <meta property="og:description" content="How to set up and use Altair on your Discord server, module by module.">
+    <meta property="og:url" content="https://altairbot.github.io/docs.html">
+    <meta property="og:image" content="https://altairbot.github.io/img/altair_logo_v5.png">
+    <meta name="twitter:card" content="summary">
     <title>Documentation | Altair</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/mobile.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .doc-section {
@@ -108,27 +120,26 @@
             Altair
         </div>
         <div class="nav-links">
-            <a href="index.html">Overview</a>
-            <a href="features.html">Systems</a>
-            <a href="commands.html">Registry</a>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="commands.html">Commands</a>
             <a href="premium.html">Pro</a>
         </div>
-        <div class="menu-toggle" id="mobile-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
+        <button type="button" class="menu-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
     </nav>
 
     <header class="hero container" style="min-height: 50vh;">
-        <div class="hud-label reveal" style="margin-bottom: 2rem;">KNOWLEDGE_BASE</div>
-        <h1 class="hero-title reveal">System <span class="text-gradient">Documentation.</span></h1>
-        <p class="hero-subtitle reveal">Complete reference for all Altair modules and commands.</p>
+        <h1 class="hero-title reveal">Documentation</h1>
+        <p class="hero-subtitle reveal">How to set up each Altair module, step by step.</p>
     </header>
 
     <main class="container" style="padding-bottom: 100px;">
         <div class="doc-grid-container" style="display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start;">
-            
+            <!-- Sidebar Nav -->
             <aside class="doc-nav glass reveal" style="padding: 1.5rem;">
-                <p class="cyber-tag" style="margin-bottom: 1rem; padding-left: 15px;">SECTIONS</p>
+                <p class="cyber-tag" style="margin-bottom: 1rem; padding-left: 15px;">Sections</p>
                 <a href="#moderation">Moderation</a>
                 <a href="#automod">AutoMod</a>
                 <a href="#tickets">Tickets</a>
@@ -157,7 +168,7 @@
                 <a href="#premium">Premium Management</a>
             </aside>
 
-            
+            <!-- Content -->
             <div>
                 <div class="search-container reveal">
                     <input type="text" id="doc-search" class="search-bar" placeholder="Search commands or modules...">
@@ -166,7 +177,7 @@
                 <!-- MODERATION -->
                 <section class="doc-section reveal" id="moderation">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.01</p>
-                    <h2><span class="text-gradient">Moderation</span></h2>
+                    <h2>Moderation</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Core moderation tools for server
                         administrators. All commands require Administrator permission.</p>
 
@@ -191,8 +202,8 @@
                 <!-- AUTOMOD -->
                 <section class="doc-section reveal" id="automod">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.02</p>
-                    <h2><span class="text-gradient">AutoMod System</span></h2>
-                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Intelligent automated moderation that
+                    <h2>AutoMod System</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Automatic moderation that
                         runs 24/7. Configurable filters for profanity, spam, links, and invites with customizable
                         thresholds and actions.</p>
 
@@ -261,7 +272,7 @@
                 <!-- TICKETS -->
                 <section class="doc-section reveal" id="tickets">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.03</p>
-                    <h2><span class="text-gradient">Ticket System</span></h2>
+                    <h2>Ticket System</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Complete support ticket system with
                         multi-role support, category management, and ticket lifecycle controls.</p>
 
@@ -292,12 +303,12 @@
                 <!-- LEVELS -->
                 <section class="doc-section reveal" id="levels">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.04</p>
-                    <h2><span class="text-gradient">Levels & XP</span></h2>
+                    <h2>Levels & XP</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Engagement-driven leveling system with
                         rank cards, leaderboards, and role rewards. Free tier includes core features; Pro unlocks
                         advanced customization.</p>
 
-                    <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--text-muted);">FREE</p>
+                    <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--text-muted);">Free</p>
                     <div class="doc-cmd glass">
                         <h4>/level rank [user]</h4>
                         <p>View your rank card or another user's. Displays level, XP progress, and server ranking.</p>
@@ -357,7 +368,7 @@
                 <!-- ECONOMY -->
                 <section class="doc-section reveal" id="economy">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.05</p>
-                    <h2><span class="text-gradient">Economy & Gambling</span></h2>
+                    <h2>Economy & Gambling</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">A robust persistent currency system (Orbs ○). Members earn Orbs through activity, dailies, and can risk them in games of chance.</p>
 
                     <div class="doc-cmd glass">
@@ -395,7 +406,7 @@
                 <!-- SHOP -->
                 <section class="doc-section reveal" id="shop">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.06</p>
-                    <h2><span class="text-gradient">Server Shop</span></h2>
+                    <h2>Server Shop</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Monetize your server engagement. Let users spend their Orbs on exclusive roles, permanent status items, and more.</p>
 
                     <div class="doc-cmd glass">
@@ -413,7 +424,7 @@
                 <!-- REACTION ROLES -->
                 <section class="doc-section reveal" id="reactionroles">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.07</p>
-                    <h2><span class="text-gradient">Reaction Roles</span></h2>
+                    <h2>Reaction Roles</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Create interactive, button-based role assignment panels. Organize your server with self-assignable roles for interests, notifications, and more.</p>
 
                     <div class="doc-cmd glass">
@@ -441,7 +452,7 @@
                 <!-- AUTOROLES -->
                 <section class="doc-section reveal" id="autoroles">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.08</p>
-                    <h2><span class="text-gradient">Autoroles</span></h2>
+                    <h2>Autoroles</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Automatically assign roles to new
                         members when they join your server.</p>
 
@@ -456,7 +467,7 @@
                 <!-- WELCOME -->
                 <section class="doc-section reveal" id="welcome">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.09</p>
-                    <h2><span class="text-gradient">Welcome System</span></h2>
+                    <h2>Welcome System</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Greet new members with customizable
                         welcome messages and channel configuration.</p>
 
@@ -471,7 +482,7 @@
                 <!-- UTILITY -->
                 <section class="doc-section reveal" id="utility">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.10</p>
-                    <h2><span class="text-gradient">Utility</span></h2>
+                    <h2>Utility</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Handy tools for everyday server
                         management and fun.</p>
 
@@ -515,7 +526,7 @@
                 <!-- INFO -->
                 <section class="doc-section reveal" id="info">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.11</p>
-                    <h2><span class="text-gradient">Info</span></h2>
+                    <h2>Info</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">System information and diagnostics.
                     </p>
 
@@ -555,12 +566,12 @@
                 <!-- CUSTOM COMMANDS -->
                 <section class="doc-section reveal" id="customcmds">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.12</p>
-                    <h2><span class="text-gradient">Custom Commands</span></h2>
+                    <h2>Custom Commands</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Create custom trigger-based commands
                         for your server. Free: up to 5 text commands. Pro: up to 30 with embeds, variables, and
                         role actions.</p>
 
-                    <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--text-muted);">FREE</p>
+                    <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--text-muted);">Free</p>
                     <div class="doc-cmd glass">
                         <h4>/customcmd create &lt;name&gt; &lt;trigger&gt; &lt;response&gt;</h4>
                         <p>Create a text command. Trigger must start with a prefix like <code>!</code> <code>?</code>
@@ -609,7 +620,7 @@
                 <!-- STARBOARD -->
                 <section class="doc-section reveal" id="starboard">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.13</p>
-                    <h2><span class="text-gradient">Starboard</span></h2>
+                    <h2>Starboard</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">A community-curated "best of"
                         channel. When a message gets enough star reactions, it's automatically reposted to a starboard
                         channel with the content, images, and a jump link.</p>
@@ -647,7 +658,7 @@
                 <!-- GIVEAWAYS -->
                 <section class="doc-section reveal" id="giveaways">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.14</p>
-                    <h2><span class="text-gradient">Giveaways</span></h2>
+                    <h2>Giveaways</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Run timed giveaways with button
                         entry, automatic winner selection, and rerolls. Up to 5 active giveaways per server. Fully
                         persistent — survives bot restarts.</p>
@@ -680,7 +691,7 @@
                 <!-- PRO: SERVER ANALYTICS -->
                 <section class="doc-section reveal" id="analytics">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .15</p>
-                    <h2><span class="text-gradient">Server Analytics</span></h2>
+                    <h2>Server Analytics</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Real-time server activity tracking.
                         Messages, member growth, channel activity, peak hours, and command usage — all with visual bar
                         charts and sparklines. Data updates live and persists for 30 days.</p>
@@ -711,7 +722,7 @@
                 <!-- PRO AUTOMOD - ANTI-RAID -->
                 <section class="doc-section reveal" id="promod-antiraid">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .16</p>
-                    <h2><span class="text-gradient">Anti-Raid</span></h2>
+                    <h2>Anti-Raid</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Join flood detection with auto-scaling
                         thresholds. Detects suspicious join patterns and triggers lockdown, kicks, and auto-unlock.
                         Requires Altair Pro.</p>
@@ -728,7 +739,7 @@
                 <!-- PRO AUTOMOD - PHISHING -->
                 <section class="doc-section reveal" id="promod-phishing">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .17</p>
-                    <h2><span class="text-gradient">Phishing Detection</span></h2>
+                    <h2>Phishing Detection</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Scam and phishing link detection using
                         a database of 36,000+ known malicious domains with lookalike domain analysis.</p>
 
@@ -744,7 +755,7 @@
                 <!-- PRO AUTOMOD - DUPLICATES -->
                 <section class="doc-section reveal" id="promod-duplicates">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .18</p>
-                    <h2><span class="text-gradient">Duplicate Detection</span></h2>
+                    <h2>Duplicate Detection</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Detects repeated messages from the
                         same or different users. Catches copypasta spam, raid messages, and repetitive content.</p>
 
@@ -761,7 +772,7 @@
                 <!-- PRO AUTOMOD - ACCOUNT GATING -->
                 <section class="doc-section reveal" id="promod-accountgate">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .19</p>
-                    <h2><span class="text-gradient">Account Gating</span></h2>
+                    <h2>Account Gating</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">New account filtering. Flag or
                         restrict accounts that are too new, have no avatar, or look suspicious. Useful for preventing
                         alt abuse.</p>
@@ -778,7 +789,7 @@
                 <!-- PRO AUTOMOD - AUTO-SLOWMODE -->
                 <section class="doc-section reveal" id="promod-slowmode">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .20</p>
-                    <h2><span class="text-gradient">Auto-Slowmode</span></h2>
+                    <h2>Auto-Slowmode</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Dynamic slowmode that activates
                         automatically when chat activity spikes. Adapts in real-time with tiered thresholds (moderate,
                         high, extreme) and lifts when things calm down.</p>
@@ -795,7 +806,7 @@
                 <!-- PRO AUTOMOD - ATTACHMENTS -->
                 <section class="doc-section reveal" id="promod-attachments">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .21</p>
-                    <h2><span class="text-gradient">Attachment Filtering</span></h2>
+                    <h2>Attachment Filtering</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Control file uploads in your server.
                         Block dangerous file types, set up media-only channels, and enforce file size limits.</p>
 
@@ -811,7 +822,7 @@
                 <!-- PRO AUTOMOD - REGEX -->
                 <section class="doc-section reveal" id="promod-regex">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .22</p>
-                    <h2><span class="text-gradient">Regex Filters</span></h2>
+                    <h2>Regex Filters</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Create custom regex-based content
                         filters. Match patterns in messages and take action automatically. Supports test mode for safe
                         testing.</p>
@@ -828,7 +839,7 @@
                 <!-- PRO AUTOMOD - AUTOPURGE -->
                 <section class="doc-section reveal" id="promod-autopurge">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .23</p>
-                    <h2><span class="text-gradient">Auto-Purge</span></h2>
+                    <h2>Auto-Purge</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Automatically clean up old messages in
                         specified channels on a schedule. Great for bot-spam channels, temp channels, and keeping things
                         tidy.</p>
@@ -845,7 +856,7 @@
                 <!-- PRO AUTOMOD - VIEW & SETUP -->
                 <section class="doc-section reveal" id="promod-tools">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .24</p>
-                    <h2><span class="text-gradient">Pro Tools</span></h2>
+                    <h2>Pro Tools</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Utility commands for managing your Pro
                         AutoMod configuration.</p>
 
@@ -866,7 +877,7 @@
                 <!-- PREMIUM MANAGEMENT -->
                 <section class="doc-section reveal" id="premium">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .25</p>
-                    <h2><span class="text-gradient">Premium Management</span></h2>
+                    <h2>Premium Management</h2>
                     <p style="color: var(--text-secondary); margin-bottom: 2rem;">Manage your Altair Pro subscription.
                         Activate Pro on your server, move it between servers, or check your plan status.</p>
 
@@ -905,20 +916,10 @@
         </div>
     </footer>
 
-    
+    <!-- Back to Top Button -->
     <button id="back-to-top" class="glass">
         <i class="fas fa-arrow-up"></i>
     </button>
-
-    
-    <div class="status-strip">
-        <span style="display: flex; align-items: center;"><span class="status-dot"></span>SYS_OPERATIONAL</span>
-        <span class="status-optional">|</span>
-        <span class="status-optional">SSL_ENCRYPTED</span>
-        <span class="status-optional">|</span>
-        <span class="status-optional">AUTH_V2.0</span>
-        <span>BUILD 1.1.0</span>
-    </div>
 
     <script src="js/auth.js"></script>
         // Back to Top and Reveal logic now handled by Auth in auth.js

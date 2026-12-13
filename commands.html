@@ -4,9 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Altair slash command, grouped by module, with what each one does.">
+    <meta name="theme-color" content="#030303">
+    <link rel="icon" type="image/png" href="img/altair_logo_v5.png">
+    <link rel="apple-touch-icon" href="img/altair_logo_v5.png">
+    <link rel="canonical" href="https://altairbot.github.io/commands.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Altair">
+    <meta property="og:title" content="Commands | Altair">
+    <meta property="og:description" content="Every Altair slash command, grouped by module, with what each one does.">
+    <meta property="og:url" content="https://altairbot.github.io/commands.html">
+    <meta property="og:image" content="https://altairbot.github.io/img/altair_logo_v5.png">
+    <meta name="twitter:card" content="summary">
     <title>Commands | Altair</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/mobile.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
@@ -18,28 +30,26 @@
             Altair
         </div>
         <div class="nav-links">
-            <a href="index.html">Overview</a>
-            <a href="features.html">Systems</a>
-            <a href="commands.html" class="active">Registry</a>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="commands.html" class="active">Commands</a>
             <a href="premium.html">Pro</a>
         </div>
-        <div class="menu-toggle" id="mobile-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
+        <button type="button" class="menu-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
     </nav>
 
     <header class="hero container" style="min-height: 50vh;">
-        <div class="hud-label reveal" style="margin-bottom: 2rem;">SYS.REGISTRY</div>
-        <h1 class="hero-title reveal">Command <br><span class="text-gradient">Index.</span></h1>
-        <p class="hero-subtitle reveal">Browse our comprehensive list of commands. Simple, powerful, and easy to use.
-        </p>
+        <h1 class="hero-title reveal">Commands</h1>
+        <p class="hero-subtitle reveal">Every slash command Altair has, grouped by module.</p>
     </header>
 
     <main class="container">
         <section class="section-padding" style="padding-top: 40px;">
             <div class="bento-grid">
 
-                
+                <!-- Command list in bento format -->
                 <div class="glass bento-item span-12 reveal">
                     <div class="command-inner-grid">
 
@@ -47,7 +57,7 @@
                             <div class="hud-label" style="font-size: 1rem; color: #fff; margin-bottom: 12px;"><i
                                     class="fas fa-shield-alt text-green" style="margin-right: 8px;"></i> /automod setup
                             </div>
-                            <p style="color: var(--text-secondary);">Activate smart filters to automatically remove spam
+                            <p style="color: var(--text-secondary);">Turn on filters to automatically remove spam
                                 and bad words.</p>
                         </div>
 
@@ -240,16 +250,6 @@
     </footer>
 
     
-    <div class="status-strip">
-        <span style="display: flex; align-items: center;"><span class="status-dot"></span>SYS_OPERATIONAL</span>
-        <span class="status-optional">|</span>
-        <span class="status-optional">SSL_ENCRYPTED</span>
-        <span class="status-optional">|</span>
-        <span class="status-optional">AUTH_V2.0</span>
-        <span>BUILD 1.1.0</span>
-    </div>
-
-    
     <script src="js/auth.js"></script>
     <script>
         // Progressive Nav Scroll Logic
@@ -279,9 +279,9 @@
             });
         }
 
-        
+        // Back to Top and Reveal logic now handled by Auth in auth.js
     </script>
-    
+    <!-- Back to Top Button -->
     <button id="back-to-top" class="glass">
         <i class="fas fa-arrow-up"></i>
     </button>
