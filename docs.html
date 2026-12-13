@@ -69,6 +69,8 @@
         }
 
         
+        .doc-nav { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.3) transparent; }
+
         .doc-nav::-webkit-scrollbar {
             width: 8px;
         }
@@ -80,7 +82,7 @@
         }
 
         .doc-nav::-webkit-scrollbar-thumb {
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.3);
             border-radius: 10px;
             
             border: 2px solid transparent;
@@ -88,7 +90,7 @@
         }
 
         .doc-nav::-webkit-scrollbar-thumb:hover {
-            background: var(--accent-primary);
+            background: var(--green);
             background-clip: content-box;
         }
 
@@ -490,8 +492,8 @@
                         <span class="doc-perm">REQUIRES: NONE</span>
                     </div>
                     <div class="doc-cmd glass">
-                        <h4>/say &lt;message&gt;</h4>
-                        <p>Make the bot send a message as itself. Useful for announcements.</p>
+                        <h4>/setup config</h4>
+                        <p>Set up the bot log channel: create one automatically, pick an existing channel, turn logs on or off, or check the current setup with <code>/setup status</code>.</p>
                         <span class="doc-perm">REQUIRES: ADMINISTRATOR</span>
                     </div>
                     <div class="doc-cmd glass">
@@ -528,8 +530,8 @@
                         <span class="doc-perm">REQUIRES: NONE</span>
                     </div>
                     <div class="doc-cmd glass">
-                        <h4>/servers</h4>
-                        <p>View how many servers Altair is currently active in.</p>
+                        <h4>/globalranks</h4>
+                        <p>See the top 10 members by XP across every server that uses Altair.</p>
                         <span class="doc-perm">REQUIRES: NONE</span>
                     </div>
                     <div class="doc-cmd glass">
@@ -906,7 +908,7 @@
                 let sectionHasMatch = false;
                 
                 commands.forEach(cmd => {
-                    const text = cmd.innerText.toLowerCase();
+                    const text = cmd.textContent.toLowerCase();
                     if (text.includes(query)) {
                         cmd.style.display = 'block';
                         sectionHasMatch = true;
@@ -915,8 +917,8 @@
                     }
                 });
                 
-                const sectionHeader = section.querySelector('h2').innerText.toLowerCase();
-                const sectionDesc = section.querySelector('p').innerText.toLowerCase();
+                const sectionHeader = section.querySelector('h2').textContent.toLowerCase();
+                const sectionDesc = (section.querySelector('h2 + p') || section.querySelector('p')).textContent.toLowerCase();
                 if (sectionHeader.includes(query) || sectionDesc.includes(query)) {
                     sectionHasMatch = true;
                     if (query !== '') {
@@ -925,6 +927,7 @@
                 }
                 
                 section.style.display = sectionHasMatch ? 'block' : 'none';
+                if (sectionHasMatch) section.classList.add('active');
             });
         });
     </script>
