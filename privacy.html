@@ -104,7 +104,7 @@
 
     <header class="hero container" style="min-height: 50vh;">
         <h1 class="hero-title reveal">Privacy Policy.</h1>
-        <p class="hero-subtitle reveal">Last Updated: October 19, 2026 &mdash; Effective: February 19, 2024</p>
+        <p class="hero-subtitle reveal">Last Updated: December 13, 2026 &mdash; Effective: February 19, 2024</p>
     </header>
 
     <main class="container">
@@ -113,153 +113,97 @@
 
                 <div class="legal-section">
                     <h3>1. INTRODUCTION</h3>
-                    <p>Altair ("we", "our", or "us") is a Discord bot designed for server moderation, automation, and
-                        community management. This Privacy Policy explains how we collect, use, store, and protect your
-                        information when you use Altair.</p>
+                    <p>Altair ("we", "our" or "us") is a Discord bot for moderation, levels, economy, tickets and community tools, with a web dashboard. This policy explains what Altair keeps, why, who else is involved and how long it is kept. The <code style="color: var(--accent-primary); font-family: var(--font-mono);">/privacy</code> command in Discord shows the same policy in short.</p>
                 </div>
 
                 <div class="legal-section">
-                    <h3>2. INFORMATION WE COLLECT</h3>
-                    <p><strong style="color: var(--text-primary);">Automatically Collected:</strong></p>
+                    <h3>2. WHAT WE KEEP</h3>
                     <ul>
-                        <li>Discord User ID, Username, Avatar, Discriminator</li>
-                        <li>Server ID, Channel IDs, Role information</li>
-                        <li>Message content (for AutoMod, logging, and moderation)</li>
-                        <li>Timestamps of user actions (joins, leaves, violations)</li>
-                    </ul>
-                    <p><strong style="color: var(--text-primary);">Stored Data:</strong></p>
-                    <ul>
-                        <li>Strikes/Warnings — user violations and moderation history</li>
-                        <li>Message Logs — deleted/edited message text, kept in memory only (max 24 hours), never written to disk; reported only to the log channel your server staff chose</li>
-                        <li>Welcome Config — server-specific settings</li>
-                        <li>AutoMod Config — filter lists, thresholds, ignored channels/roles</li>
-                        <li>Level Data — XP, level, and rank information</li>
-                        <li>Ticket Data — the conversation inside a ticket, stored with the ticket and erased 30 days after it is closed</li>
+                        <li><strong>IDs and names</strong> &mdash; your Discord user ID and username, and the IDs of servers, channels and roles</li>
+                        <li><strong>Moderation</strong> &mdash; strikes and the reason for each</li>
+                        <li><strong>Levels and economy</strong> &mdash; XP, level, message count, time in voice channels, balance and the items you bought</li>
+                        <li><strong>Tickets</strong> &mdash; the messages written inside a support ticket</li>
+                        <li><strong>Giveaways</strong> &mdash; who entered and who won</li>
+                        <li><strong>Server statistics</strong> &mdash; messages per day for each member, joins and leaves, and which commands were used</li>
+                        <li><strong>Dashboard</strong> &mdash; when you log in with Discord: your ID, name, avatar and the list of servers you manage; and a record of which settings you changed, shown to the other admins of that server</li>
+                        <li><strong>Altair Pro</strong> &mdash; your Stripe customer and subscription IDs. Payments are handled by Stripe; we never see or keep card details</li>
+                        <li><strong>Server settings</strong> &mdash; everything server admins set up in Altair</li>
                     </ul>
                 </div>
 
                 <div class="legal-section">
-                    <h3>3. HOW WE USE YOUR INFORMATION</h3>
-                    <ul>
-                        <li><strong style="color: var(--text-primary);">Moderation</strong> — Enforcing server rules via
-                            AutoMod (strikes, timeouts, kicks, bans)</li>
-                        <li><strong style="color: var(--text-primary);">Logging</strong> — Tracking message
-                            edits/deletions for moderation purposes</li>
-                        <li><strong style="color: var(--text-primary);">Welcome System</strong> — Greeting new members
-                            with custom messages</li>
-                        <li><strong style="color: var(--text-primary);">Security</strong> — Preventing spam, raids, and
-                            malicious content</li>
-                        <li><strong style="color: var(--text-primary);">Leveling</strong> — Tracking engagement and
-                            awarding XP/role rewards</li>
-                        <li><strong style="color: var(--text-primary);">Analytics</strong> — Anonymous statistics on bot
-                            usage and performance</li>
-                    </ul>
+                    <h3>3. MESSAGE TEXT</h3>
+                    <p>Altair reads messages to run AutoMod, levels and custom commands, and forgets them right after. For the edited and deleted message logs, message text is kept <strong>in memory only, for at most 24 hours, and never written to disk</strong>; it is shown only in the log channel your server staff chose. The messages inside support tickets are the only message text saved to disk.</p>
                 </div>
 
                 <div class="legal-section">
-                    <h3>4. DATA STORAGE & SECURITY</h3>
+                    <h3>4. HOW WE USE IT</h3>
                     <ul>
-                        <li>All data is stored in a database on the <strong style="color: var(--text-primary);">server that hosts the bot</strong></li>
-                        <li>Data is <strong style="color: var(--text-primary);">NOT</strong> shared with third parties
-                            or external services</li>
-                        <li>No cloud storage, no data selling, no advertising</li>
-                        <li>The database is protected by the host's access controls. It is not encrypted at the application level.</li>
-                        <li>Access limited to bot administrators only</li>
+                        <li><strong>Moderation and safety</strong> &mdash; AutoMod, strikes, timeouts, kicks and bans, raid and scam-link protection</li>
+                        <li><strong>Logs</strong> &mdash; showing staff edited and deleted messages and moderation actions</li>
+                        <li><strong>Community features</strong> &mdash; welcome messages, automatic roles, levels and rewards, economy and shop, giveaways, tickets, starboard and social alerts</li>
+                        <li><strong>Statistics</strong> &mdash; the activity charts server admins see in the dashboard</li>
+                        <li><strong>Altair Pro</strong> &mdash; knowing which servers have paid features</li>
                     </ul>
+                    <p>We never sell data and never use it for advertising.</p>
                 </div>
 
                 <div class="legal-section">
-                    <h3>5. DATA RETENTION</h3>
+                    <h3>5. WHO ELSE IS INVOLVED</h3>
+                    <ul>
+                        <li><strong>Discord</strong> &mdash; Altair runs on Discord, and the dashboard logs you in with Discord</li>
+                        <li><strong>Stripe</strong> &mdash; handles Altair Pro payments</li>
+                        <li><strong>Oracle Cloud</strong> &mdash; hosts the bot and its database</li>
+                        <li><strong>Cloudflare</strong> &mdash; carries traffic to the dashboard and protects it from attacks</li>
+                        <li><strong>YouTube and Twitch</strong> &mdash; Altair looks up the public channels a server follows for social alerts. Nothing about you is sent to them</li>
+                    </ul>
+                    <p>The database is protected by the host's access controls and is not encrypted at the application level. Only the Altair developers can reach it.</p>
+                </div>
+
+                <div class="legal-section">
+                    <h3>6. HOW LONG WE KEEP IT</h3>
                     <table class="data-table">
-                        <thead>
-                            <tr>
-                                <th>Data Type</th>
-                                <th>Retention</th>
-                            </tr>
-                        </thead>
+                        <thead><tr><th>Data</th><th>Kept for</th></tr></thead>
                         <tbody>
-                            <tr>
-                                <td>Strikes & Warnings</td>
-                                <td>Permanent until manually reset by admin</td>
-                            </tr>
-                            <tr>
-                                <td>Message Logs</td>
-                                <td>Memory only, up to 24 hours, never saved to disk</td>
-                            </tr>
-                            <tr>
-                                <td>Config Settings</td>
-                                <td>Until bot removal from server</td>
-                            </tr>
-                            <tr>
-                                <td>User Profiles</td>
-                                <td>Cached temporarily, refreshed on demand</td>
-                            </tr>
-                            <tr>
-                                <td>Level/XP Data</td>
-                                <td>Persistent until admin reset</td>
-                            </tr>
-                            <tr>
-                                <td>Ticket Conversations</td>
-                                <td>Erased 30 days after the ticket is closed (Pro servers also receive a transcript file in their log channel)</td>
-                            </tr>
+                            <tr><td>Edited and deleted message text</td><td>Up to 24 hours, memory only</td></tr>
+                            <tr><td>Ticket messages</td><td>30 days after the ticket is closed (Pro servers also get a transcript file in their log channel)</td></tr>
+                            <tr><td>Server statistics</td><td>30 days</td></tr>
+                            <tr><td>Finished giveaways</td><td>30 days</td></tr>
+                            <tr><td>Strikes</td><td>Until an admin resets them; records with no active strikes are removed after 90 days</td></tr>
+                            <tr><td>Dashboard login</td><td>7 days</td></tr>
+                            <tr><td>Levels, economy and server settings</td><td>Until an admin resets them or you ask us to delete them</td></tr>
                         </tbody>
                     </table>
-                    <p>You may request data deletion at any time (see Section 8).</p>
                 </div>
 
                 <div class="legal-section">
-                    <h3>6. YOUR RIGHTS</h3>
+                    <h3>7. YOUR CHOICES</h3>
                     <ul>
-                        <li><strong style="color: var(--text-primary);">Right to Access</strong> — View your stored data
-                            via <code
-                                style="color: var(--accent-primary); font-family: var(--font-mono);">/automod user</code>
-                        </li>
-                        <li><strong style="color: var(--text-primary);">Right to Rectification</strong> — Request
-                            correction of inaccurate data</li>
-                        <li><strong style="color: var(--text-primary);">Right to Erasure</strong> — Request complete
-                            deletion of your data</li>
-                        <li><strong style="color: var(--text-primary);">Right to Restrict</strong> — Use the "Stop logging my messages" button in <code>/privacy</code> to exclude your messages from message logs in every server</li>
-                        <li><strong style="color: var(--text-primary);">Right to Portability</strong> — Export your data
-                            in readable format</li>
+                        <li><strong>See</strong> your moderation record with <code style="color: var(--accent-primary); font-family: var(--font-mono);">/automod user</code></li>
+                        <li><strong>Stop message logging</strong> of your messages in every server with the button in <code style="color: var(--accent-primary); font-family: var(--font-mono);">/privacy</code></li>
+                        <li><strong>Delete</strong> your strikes in a server with the button in <code style="color: var(--accent-primary); font-family: var(--font-mono);">/privacy</code></li>
+                        <li><strong>Export or delete all your data</strong> &mdash; write to altairdiscordbot@gmail.com or contact us in the support server. We answer within 48 hours</li>
                     </ul>
+                    <p>If you live in the EU or the UK you also have the right to correct your data and to complain to your data protection authority.</p>
                 </div>
 
                 <div class="legal-section">
-                    <h3>7. SERVER ADMINISTRATOR CONTROLS</h3>
-                    <p>Server owners and admins with Administrator permission can:</p>
-                    <ul>
-                        <li>Configure what data is collected (toggle modules on/off)</li>
-                        <li>Turn message logging off, or ignore channels, from the dashboard or <code>/setup</code></li>
-                        <li>Delete user data via <code
-                                style="color: var(--accent-primary); font-family: var(--font-mono);">/automod reset</code>
-                        </li>
-                                                <li>Disable data collection entirely via <code
-                                style="color: var(--accent-primary); font-family: var(--font-mono);">/automod toggle</code>
-                        </li>
-                    </ul>
+                    <h3>8. SERVER ADMINS</h3>
+                    <p>Server admins choose which modules run, can turn message logging off or ignore channels and roles (from the dashboard or <code style="color: var(--accent-primary); font-family: var(--font-mono);">/setup</code>), and can reset a member with <code style="color: var(--accent-primary); font-family: var(--font-mono);">/automod reset</code>.</p>
                 </div>
 
                 <div class="legal-section">
-                    <h3>8. CONTACT & DATA REQUESTS</h3>
-                    <p>For privacy inquiries or data requests:</p>
+                    <h3>9. CONTACT</h3>
                     <ul>
-                        <li>Use <code
-                                style="color: var(--accent-primary); font-family: var(--font-mono);">/privacy</code> in
-                            Discord for self-service options</li>
-                        <li><strong>Email (Data Protection Officer):</strong> altairdiscordbot@gmail.com</li>
-                        <li>Join the <a href="support.html" style="color: var(--accent-primary);">Support Server</a> for
-                            direct assistance</li>
-                        <li>Use <code style="color: var(--accent-primary); font-family: var(--font-mono);">/bug</code>
-                            to contact the development team</li>
-                        <li>Deletion requests are typically processed within 48 hours</li>
+                        <li>Email: altairdiscordbot@gmail.com</li>
+                        <li>The <a href="support.html" style="color: var(--accent-primary);">support server</a></li>
+                        <li><code style="color: var(--accent-primary); font-family: var(--font-mono);">/bug</code> in Discord</li>
                     </ul>
                 </div>
 
                 <div class="legal-section" style="margin-bottom: 0;">
-                    <h3>9. POLICY CHANGES</h3>
-                    <p>We may update this Privacy Policy periodically. Changes will be posted on this page, announced in
-                        the support server, and dated at the top. Continued use after changes constitutes acceptance.
-                    </p>
+                    <h3>10. CHANGES</h3>
+                    <p>If this policy changes, the date at the top changes and we post it in the support server. Using Altair after a change means you accept it. Altair is for people who meet Discord's minimum age.</p>
                 </div>
             </div>
         </div>
