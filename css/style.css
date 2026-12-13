@@ -1017,3 +1017,6 @@ nav {
 /* List items and command names read as text, not terminal output. */
 li.hud-label { font-family: var(--font-sans); font-size: 0.95rem; font-weight: 400; }
 .plan-terms { margin-top: 12px; font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); }
+/* Command list: two columns on wide screens, with room between each divider and the next command. */
+.command-inner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; row-gap: 28px; }
+.command-inner-grid > div p { line-height: 1.55; }
