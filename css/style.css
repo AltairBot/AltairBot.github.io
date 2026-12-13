@@ -1,12 +1,5 @@
-/* 
-    ALTAIR DESIGN SYSTEM V5
-    Apple Pro × Cyberpunk HUD Fusion
-    ─────────────────────────────────────
-    Massive typography, bento-box layouts,
-    heavy glassmorphism blurs, acid green HUD accents.
-*/
 
-/* Fonts are served from this site, not Google, so visitors' IPs are never sent to a third party. */
+
 @font-face { font-family: 'Inter'; font-style: normal; font-display: swap; font-weight: 100 900;
   src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
@@ -17,49 +10,40 @@
   src: url('../fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2-variations'); }
 
 :root {
-    /* ── Surface (Darker, OLED-like) ── */
+    
     --bg-base: #030303;
     --bg-elevated: #0a0a0a;
 
-    /* ── Apple Glass ── */
     --glass-bg: #0c0c0d;
     --glass-border: rgba(255, 255, 255, 0.11);
     --glass-hover-border: rgba(200, 255, 0, 0.3);
     --glass-blur: blur(40px);
 
-    /* ── Text ── */
     --text-primary: #f5f5f7;
-    /* Apple's standard off-white */
+    
     --text-secondary: #a3a3a9;
-    /* Apple's standard gray */
+    
     --text-muted: #8a8a91;
     --text-inverse: #000000;
 
-    /* ── Cyberpunk Accents ── */
     --green: #C8FF00;
     --green-glow: rgba(200, 255, 0, 0.15);
     --green-dim: rgba(200, 255, 0, 0.05);
 
-    /* ── Typography ── */
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-    /* ── Apple Geometry ── */
     --radius-sm: 8px;
     --radius-md: 14px;
     --radius-lg: 20px;
     --radius-xl: 28px;
 
-    /* ── Motion ── */
     --spring: cubic-bezier(0.175, 0.885, 0.32, 1.15);
-    /* Snappy bouncy spring */
+    
     --ease-apple: cubic-bezier(0.25, 1, 0.5, 1);
     --duration: 0.5s;
 }
 
-/* ══════════════════════════════════
-   RESET
-   ══════════════════════════════════ */
 *,
 *::before,
 *::after {
@@ -79,7 +63,7 @@ body {
     font-family: var(--font-sans);
     line-height: 1.5;
     overflow-x: hidden;
-    /* Subtle tech grid background */
+    
     background-color: var(--bg-base);
     background-image:
         linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
@@ -88,7 +72,6 @@ body {
     background-position: center top;
 }
 
-/* Radial light source behind everything */
 body::before {
     content: '';
     position: fixed;
@@ -107,19 +90,15 @@ a {
     color: inherit;
 }
 
-/* ══════════════════════════════════
-   TYPOGRAPHY
-   ══════════════════════════════════ */
 h1,
 h2,
 h3,
 h4 {
     font-weight: 700;
     letter-spacing: -0.04em;
-    /* Tight Apple Pro tracking */
+    
 }
 
-/* Massive Apple-style headlines */
 .hero-title {
     font-size: clamp(3.5rem, 8vw, 7rem);
     line-height: 1.05;
@@ -156,7 +135,6 @@ h4 {
     letter-spacing: -0.01em;
 }
 
-/* Cyberpunk HUD text components */
 .hud-label {
     font-family: var(--font-mono);
     font-size: 0.75rem;
@@ -183,9 +161,6 @@ h4 {
     letter-spacing: -0.02em;
 }
 
-/* ══════════════════════════════════
-   APPLE GLASS CARDS
-   ══════════════════════════════════ */
 .glass {
     background: var(--glass-bg);
     border: 1px solid var(--glass-border);
@@ -218,9 +193,6 @@ h4 {
         0 0 40px var(--green-dim);
 }
 
-/* ══════════════════════════════════
-   NAVIGATION
-   ══════════════════════════════════ */
 nav {
     --nav-w: 92%;
     --nav-max-w: 1200px;
@@ -246,12 +218,10 @@ nav {
     align-items: center;
     padding: 0 24px 0 12px;
     z-index: 1000;
-    /* transition removed for smooth dynamic updates, but kept for non-scroll state changes */
+    
     transition: background 0.3s ease, border-color 0.3s ease;
     will-change: width, top, border-radius, max-width;
 }
-
-/* Base style remains clean; JS will override variables */
 
 .logo {
     display: flex;
@@ -293,9 +263,6 @@ nav {
     color: var(--text-primary);
 }
 
-/* ══════════════════════════════════
-   BUTTONS
-   ══════════════════════════════════ */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -348,9 +315,6 @@ nav {
     transform: scale(1.04);
 }
 
-/* ══════════════════════════════════
-   LAYOUT
-   ══════════════════════════════════ */
 .container {
     max-width: 1400px;
     margin: 0 auto;
@@ -361,9 +325,6 @@ nav {
     padding: 160px 0;
 }
 
-/* ══════════════════════════════════
-   HERO
-   ══════════════════════════════════ */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -381,9 +342,6 @@ nav {
     margin-top: 2rem;
 }
 
-/* ══════════════════════════════════
-   BENTO GRID (Apple Style Layout)
-   ══════════════════════════════════ */
 .bento-grid {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -397,7 +355,6 @@ nav {
     flex-direction: column;
 }
 
-/* Spans */
 .span-12 {
     grid-column: span 12;
 }
@@ -438,9 +395,6 @@ nav {
     font-size: 1.1rem;
 }
 
-/* ══════════════════════════════════
-   HUD STATUS BAR
-   ══════════════════════════════════ */
 .status-strip {
     position: fixed;
     bottom: 24px;
@@ -484,9 +438,6 @@ nav {
     }
 }
 
-/* ══════════════════════════════════
-   ENTRANCE ANIMATIONS
-   ══════════════════════════════════ */
 .reveal {
     opacity: 0;
     visibility: hidden;
@@ -508,9 +459,6 @@ nav {
     transition: all 1s var(--ease-apple), visibility 0s, border-color 1s var(--ease-apple);
 }
 
-/* ══════════════════════════════════
-   RESPONSIVE OVERRIDES
-   ══════════════════════════════════ */
 @media (max-width: 1024px) {
 
     .span-8,
@@ -539,9 +487,6 @@ nav {
     }
 }
 
-/* ══════════════════════════════════
-   USER PROFILE & DROPDOWN
-   ══════════════════════════════════ */
 .user-profile-nav {
     position: relative;
     display: flex;
@@ -651,9 +596,6 @@ nav {
     transition: color 0.2s ease;
 }
 
-/* ══════════════════════════════════
-   DISCORD FLOATING MESSAGES (APPLE PRO STYLE)
-   ══════════════════════════════════ */
 .bubble-container {
     height: 100%;
     min-height: 400px;
@@ -804,14 +746,11 @@ nav {
     font-size: 0.85rem;
     line-height: 1.4;
 }
-/* Status strip responsive \u2014 W-14 fix */
+
 @media (max-width: 767px) {
   .status-optional { display: none; }
 }
 
-/* ══════════════════════════════════
-   COMPARISON CHART
-   ══════════════════════════════════ */
 .comparison-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -911,7 +850,6 @@ nav {
     }
 }
 
-/* ── Search Container & Bar ── */
 .search-container {
     margin-bottom: 3rem;
     position: relative;
@@ -993,12 +931,6 @@ nav {
     display: none;
 }
 
-
-/* ══════════════════════════════════
-   CLEAN-UP PASS
-   Cards sit on the page with a visible hairline border and no drop shadow; only the nav floats.
-   One accent (green). No gradient text, no tinted icon tiles, no all-caps eyebrow labels.
-   ══════════════════════════════════ */
 .glass { box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 .glass::before { display: none; }
 .glass.active:hover { transform: none; box-shadow: none; border-color: rgba(255, 255, 255, 0.22); }
@@ -1012,11 +944,11 @@ nav {
 :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 4px; }
 .menu-toggle { background: none; border: none; color: inherit; font: inherit; cursor: pointer; padding: 8px; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1 !important; transform: none !important; transition: none !important; } }
-/* All buttons share one type treatment: sans, sentence case. */
+
 .btn, .btn-cyber, .btn-primary, .btn-secondary { font-family: var(--font-sans); text-transform: none; letter-spacing: -0.01em; font-size: 1rem; font-weight: 600; }
-/* List items and command names read as text, not terminal output. */
+
 li.hud-label { font-family: var(--font-sans); font-size: 0.95rem; font-weight: 400; }
 .plan-terms { margin-top: 12px; font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); }
-/* Command list: two columns on wide screens, with room between each divider and the next command. */
+
 .command-inner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; row-gap: 28px; }
 .command-inner-grid > div p { line-height: 1.55; }

@@ -24,8 +24,6 @@ const Auth = {
             toggle.addEventListener('click', (e) => {
                 e.stopPropagation();
                 navLinks.classList.toggle('mobile-active');
-
-                // Change icon
                 const icon = toggle.querySelector('i');
                 if (navLinks.classList.contains('mobile-active')) {
                     icon.className = 'fas fa-times';
@@ -33,16 +31,12 @@ const Auth = {
                     icon.className = 'fas fa-bars';
                 }
             });
-
-            // Close menu when clicking a link
             navLinks.querySelectorAll('a').forEach(link => {
                 link.addEventListener('click', () => {
                     navLinks.classList.remove('mobile-active');
                     toggle.querySelector('i').className = 'fas fa-bars';
                 });
             });
-
-            // Close menu when clicking outside
             document.addEventListener('click', (e) => {
                 if (!navLinks.contains(e.target) && !toggle.contains(e.target)) {
                     navLinks.classList.remove('mobile-active');

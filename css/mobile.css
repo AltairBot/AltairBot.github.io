@@ -1,20 +1,15 @@
-/* 
-    ALTAIR MOBILE OVERRIDES
-    ─────────────────────────────────────
-    Purely for screens < 768px.
-*/
+
 
 .menu-toggle {
     display: none;
 }
 
 @media (max-width: 768px) {
-    /* ── Global Spacing ── */
+    
     .section-padding {
         padding: 60px 0 !important;
     }
 
-    /* ── Navigation ── */
     #navbar {
         padding: 0 16px !important;
     }
@@ -64,7 +59,6 @@
         to { opacity: 1; transform: translateY(0); }
     }
 
-    /* ── Typography fixes ── */
     .hero-title {
         font-size: 2.6rem !important;
         line-height: 1.1 !important;
@@ -81,7 +75,6 @@
         font-size: 1.8rem !important;
     }
 
-    /* ── Bento Grid Fixes (Square Cards) ── */
     .bento-grid, 
     main .bento-grid {
         display: flex !important;
@@ -109,7 +102,6 @@
         box-sizing: border-box !important;
     }
 
-    /* Exceptions for large sections on Features/Systems page */
     .bento-item.span-12,
     .bento-item.span-8 {
         max-width: 600px !important;
@@ -143,7 +135,6 @@
         color: var(--text-secondary) !important;
     }
 
-    /* ── Discord Mocks (Text Blobs) ── */
     .bubble-container {
         padding: 24px 12px !important;
         min-height: auto !important;
@@ -175,11 +166,10 @@
         line-height: 1.3 !important;
     }
 
-    /* ── Overflow & Wiggling ── */
     body, html {
         overflow-x: hidden !important;
         max-width: 100vw !important;
-        scroll-padding-top: 100px !important; /* Account for fixed navbar */
+        scroll-padding-top: 100px !important; 
     }
 
     .hud-value,
@@ -194,7 +184,6 @@
         letter-spacing: 0.05em !important;
     }
 
-    /* ── Documentation Page ── */
     .doc-grid-container {
         grid-template-columns: 1fr !important;
         gap: 20px !important;
@@ -242,7 +231,6 @@
         height: 50px !important;
     }
 
-    /* ── Comparisons ── */
     .comparison-grid {
         grid-template-columns: 1fr !important;
         gap: 24px !important;

@@ -64,25 +64,25 @@
             top: 100px;
             max-height: calc(100vh - 140px);
             overflow-y: auto;
-            /* Use padding to keep content away from the edge */
+            
             padding-right: 5px;
         }
 
-        /* Prevent scrollbar from clipping through rounded corners */
+        
         .doc-nav::-webkit-scrollbar {
             width: 8px;
         }
 
         .doc-nav::-webkit-scrollbar-track {
             background: transparent;
-            /* Add margin to track to respect rounded corners */
+            
             margin: 10px 0;
         }
 
         .doc-nav::-webkit-scrollbar-thumb {
             background: rgba(255, 255, 255, 0.1);
             border-radius: 10px;
-            /* Add a transparent border and use background-clip to create "padding" around the thumb */
+            
             border: 2px solid transparent;
             background-clip: content-box;
         }
@@ -137,7 +137,6 @@
 
     <main class="container" style="padding-bottom: 100px;">
         <div class="doc-grid-container" style="display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start;">
-            <!-- Sidebar Nav -->
             <aside class="doc-nav glass reveal" style="padding: 1.5rem;">
                 <p class="cyber-tag" style="margin-bottom: 1rem; padding-left: 15px;">Sections</p>
                 <a href="#moderation">Moderation</a>
@@ -168,13 +167,11 @@
                 <a href="#premium">Premium Management</a>
             </aside>
 
-            <!-- Content -->
             <div>
                 <div class="search-container reveal">
                     <input type="text" id="doc-search" class="search-bar" placeholder="Search commands or modules...">
                     <i class="fas fa-search search-icon"></i>
                 </div>
-                <!-- MODERATION -->
                 <section class="doc-section reveal" id="moderation">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.01</p>
                     <h2>Moderation</h2>
@@ -199,7 +196,6 @@
                     </div>
                 </section>
 
-                <!-- AUTOMOD -->
                 <section class="doc-section reveal" id="automod">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.02</p>
                     <h2>AutoMod System</h2>
@@ -269,7 +265,6 @@
                     </div>
                 </section>
 
-                <!-- TICKETS -->
                 <section class="doc-section reveal" id="tickets">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.03</p>
                     <h2>Ticket System</h2>
@@ -300,7 +295,6 @@
                     </div>
                 </section>
 
-                <!-- LEVELS -->
                 <section class="doc-section reveal" id="levels">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.04</p>
                     <h2>Levels & XP</h2>
@@ -365,7 +359,6 @@
                     </div>
                 </section>
 
-                <!-- ECONOMY -->
                 <section class="doc-section reveal" id="economy">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.05</p>
                     <h2>Economy & Gambling</h2>
@@ -403,7 +396,6 @@
                     </div>
                 </section>
 
-                <!-- SHOP -->
                 <section class="doc-section reveal" id="shop">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.06</p>
                     <h2>Server Shop</h2>
@@ -421,7 +413,6 @@
                     </div>
                 </section>
 
-                <!-- REACTION ROLES -->
                 <section class="doc-section reveal" id="reactionroles">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.07</p>
                     <h2>Reaction Roles</h2>
@@ -449,7 +440,6 @@
                     </div>
                 </section>
 
-                <!-- AUTOROLES -->
                 <section class="doc-section reveal" id="autoroles">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.08</p>
                     <h2>Autoroles</h2>
@@ -464,7 +454,6 @@
                     </div>
                 </section>
 
-                <!-- WELCOME -->
                 <section class="doc-section reveal" id="welcome">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.09</p>
                     <h2>Welcome System</h2>
@@ -479,7 +468,6 @@
                     </div>
                 </section>
 
-                <!-- UTILITY -->
                 <section class="doc-section reveal" id="utility">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.10</p>
                     <h2>Utility</h2>
@@ -523,7 +511,6 @@
                     </div>
                 </section>
 
-                <!-- INFO -->
                 <section class="doc-section reveal" id="info">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.11</p>
                     <h2>Info</h2>
@@ -563,7 +550,6 @@
                     </div>
                 </section>
 
-                <!-- CUSTOM COMMANDS -->
                 <section class="doc-section reveal" id="customcmds">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.12</p>
                     <h2>Custom Commands</h2>
@@ -617,7 +603,6 @@
                     </div>
                 </section>
 
-                <!-- STARBOARD -->
                 <section class="doc-section reveal" id="starboard">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.13</p>
                     <h2>Starboard</h2>
@@ -655,7 +640,6 @@
                     </div>
                 </section>
 
-                <!-- GIVEAWAYS -->
                 <section class="doc-section reveal" id="giveaways">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.14</p>
                     <h2>Giveaways</h2>
@@ -688,7 +672,6 @@
                     </div>
                 </section>
 
-                <!-- PRO: SERVER ANALYTICS -->
                 <section class="doc-section reveal" id="analytics">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .15</p>
                     <h2>Server Analytics</h2>
@@ -719,7 +702,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - ANTI-RAID -->
                 <section class="doc-section reveal" id="promod-antiraid">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .16</p>
                     <h2>Anti-Raid</h2>
@@ -736,7 +718,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - PHISHING -->
                 <section class="doc-section reveal" id="promod-phishing">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .17</p>
                     <h2>Phishing Detection</h2>
@@ -752,7 +733,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - DUPLICATES -->
                 <section class="doc-section reveal" id="promod-duplicates">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .18</p>
                     <h2>Duplicate Detection</h2>
@@ -769,7 +749,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - ACCOUNT GATING -->
                 <section class="doc-section reveal" id="promod-accountgate">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .19</p>
                     <h2>Account Gating</h2>
@@ -786,7 +765,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - AUTO-SLOWMODE -->
                 <section class="doc-section reveal" id="promod-slowmode">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .20</p>
                     <h2>Auto-Slowmode</h2>
@@ -803,7 +781,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - ATTACHMENTS -->
                 <section class="doc-section reveal" id="promod-attachments">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .21</p>
                     <h2>Attachment Filtering</h2>
@@ -819,7 +796,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - REGEX -->
                 <section class="doc-section reveal" id="promod-regex">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .22</p>
                     <h2>Regex Filters</h2>
@@ -836,7 +812,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - AUTOPURGE -->
                 <section class="doc-section reveal" id="promod-autopurge">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .23</p>
                     <h2>Auto-Purge</h2>
@@ -853,7 +828,6 @@
                     </div>
                 </section>
 
-                <!-- PRO AUTOMOD - VIEW & SETUP -->
                 <section class="doc-section reveal" id="promod-tools">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .24</p>
                     <h2>Pro Tools</h2>
@@ -874,7 +848,6 @@
                     </div>
                 </section>
 
-                <!-- PREMIUM MANAGEMENT -->
                 <section class="doc-section reveal" id="premium">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem; color: var(--green);">PRO .25</p>
                     <h2>Premium Management</h2>
@@ -916,14 +889,12 @@
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
     <button id="back-to-top" class="glass">
         <i class="fas fa-arrow-up"></i>
     </button>
 
     <script src="js/auth.js"></script>
-        // Back to Top and Reveal logic now handled by Auth in auth.js
-        // Search Logic
+    <script>
         const searchInput = document.getElementById('doc-search');
         const sections = document.querySelectorAll('.doc-section');
         
@@ -944,12 +915,10 @@
                     }
                 });
                 
-                // Also check section title and description
                 const sectionHeader = section.querySelector('h2').innerText.toLowerCase();
                 const sectionDesc = section.querySelector('p').innerText.toLowerCase();
                 if (sectionHeader.includes(query) || sectionDesc.includes(query)) {
                     sectionHasMatch = true;
-                    // If section header matches, show all its commands
                     if (query !== '') {
                         commands.forEach(cmd => cmd.style.display = 'block');
                     }
