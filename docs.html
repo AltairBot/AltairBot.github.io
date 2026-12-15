@@ -197,6 +197,12 @@
                         <p>Bulk delete messages in the current channel. Supports up to 100 messages at a time.</p>
                         <span class="doc-perm">REQUIRES: ADMINISTRATOR</span>
                     </div>
+                    <div class="doc-cmd glass">
+                        <h4>/purge &lt;user&gt; [hours]</h4>
+                        <p>Delete one member's messages in every channel, even after they left. Up to 100 messages at a
+                            time, or 1000 with Pro. Discord does not let bots bulk-delete messages older than 14 days.</p>
+                        <span class="doc-perm">REQUIRES: MANAGE_MESSAGES</span>
+                    </div>
                 </section>
 
                 <section class="doc-section reveal" id="automod">
@@ -460,14 +466,37 @@
                 <section class="doc-section reveal" id="welcome">
                     <p class="cyber-tag" style="margin-bottom: 0.5rem;">.09</p>
                     <h2>Welcome System</h2>
-                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Greet new members with customizable
-                        welcome messages and channel configuration.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Greet new members with a message and
+                        a picture card, say goodbye when they leave, and skip bots.</p>
 
                     <div class="doc-cmd glass">
                         <h4>/welcome &lt;subcommand&gt;</h4>
-                        <p>Configure welcome messages, set the welcome channel, customize the greeting text, and toggle
-                            the system on or off.</p>
+                        <p>Set the welcome channel, the greeting text and colour, and turn the system on or off.
+                            <code>/welcome test</code> shows how it looks.</p>
                         <span class="doc-perm">REQUIRES: ADMINISTRATOR</span>
+                    </div>
+                    <div class="doc-cmd glass">
+                        <h4>/welcome card [enabled] [preset] [background] [title] [subtitle] [footer] [accent]</h4>
+                        <p>The picture under the welcome message: the member's avatar, a title and two lines of text on
+                            one of five built-in backgrounds. With Pro, upload your own background (up to 8 MB); the
+                            dashboard has an editor to crop and zoom it.</p>
+                        <span class="doc-perm">REQUIRES: ADMINISTRATOR · OWN BACKGROUND: PRO</span>
+                    </div>
+                    <div class="doc-cmd glass">
+                        <h4>/welcome leave [enabled] [channel] [message]</h4>
+                        <p>Post a goodbye message when someone leaves the server.</p>
+                        <span class="doc-perm">REQUIRES: ADMINISTRATOR</span>
+                    </div>
+                    <div class="doc-cmd glass">
+                        <h4>/welcome bots &lt;ignore&gt;</h4>
+                        <p>Bots that join get no welcome or goodbye (on by default).</p>
+                        <span class="doc-perm">REQUIRES: ADMINISTRATOR</span>
+                    </div>
+                    <div class="doc-cmd glass">
+                        <h4>/botprofile set [name] [avatar] [banner] [bio] · reset · view</h4>
+                        <p>Give Altair its own name, avatar, banner and bio in your server. Other servers keep the
+                            normal Altair. If the server loses Pro, the normal profile comes back on its own.</p>
+                        <span class="doc-perm">REQUIRES: MANAGE_SERVER · PRO</span>
                     </div>
                 </section>
 
@@ -602,6 +631,13 @@
                             <code>{membercount}</code>, <code>{channel}</code>, <code>{date}</code>,
                             <code>{time}</code>, and more.
                         </p>
+                        <span class="doc-perm">REQUIRES: PRO</span>
+                    </div>
+                    <div class="doc-cmd glass">
+                        <h4>/customcmd match &lt;name&gt; [mode] [trigger] [phrases] [cooldown]</h4>
+                        <p>Make a command an auto-reply: it fires when the message starts with the trigger, is exactly
+                            it, or contains it anywhere. Add up to 10 extra phrases separated by <code>|</code> and a
+                            cooldown per member in seconds.</p>
                         <span class="doc-perm">REQUIRES: PRO</span>
                     </div>
                 </section>
