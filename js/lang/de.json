@@ -535,5 +535,7 @@
  "The link may be old or mistyped. Everything about Altair starts from the home page.": "Der Link ist vielleicht alt oder vertippt. Alles über Altair beginnt auf der Startseite.",
  "<a href=\"/\" class=\"btn btn-primary\">Go to the home page</a> <a href=\"/commands.html\" class=\"btn btn-secondary\">See all commands</a>": "<a href=\"/\" class=\"btn btn-primary\">Zur Startseite</a> <a href=\"/commands.html\" class=\"btn btn-secondary\">Alle Befehle ansehen</a>",
  "Welcome new members with a picture card (built-in backgrounds, or your own with Pro), goodbye messages, and bots skipped.": "Begrüße neue Mitglieder mit einer Bildkarte (vorgegebene Hintergründe oder dein eigener mit Pro), Abschiedsnachrichten und ohne Bots.",
- "Give Altair its own name, avatar, banner and bio in your server. Other servers keep the normal Altair.": "Gib Altair auf deinem Server eigenen Namen, Avatar, Banner und Bio. Andere Server behalten das normale Altair."
+ "Give Altair its own name, avatar, banner and bio in your server. Other servers keep the normal Altair.": "Gib Altair auf deinem Server eigenen Namen, Avatar, Banner und Bio. Andere Server behalten das normale Altair.",
+ "Auto-replies that fire when a message contains a phrase or matches it exactly, with extra trigger phrases and a cooldown per member.": "Auto-Antworten, wenn eine Nachricht einen Satz enthält oder genau passt, mit weiteren Sätzen und Abklingzeit pro Mitglied.",
+ "Delete a member's recent messages in every channel at once, even after they left. Up to 100 messages, or 1000 with Pro.": "Lösche die letzten Nachrichten eines Mitglieds in allen Kanälen auf einmal, auch wenn es schon weg ist. Bis 100, mit Pro 1000."
 }
